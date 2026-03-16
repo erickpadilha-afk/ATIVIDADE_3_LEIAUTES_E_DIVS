@@ -1,0 +1,45 @@
+*{
+    text-align: center;
+    margin: 0;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+h1{
+    color: white;
+}
+body{
+    background-color: #7a00ff;
+}
+.fundo{
+    color: white;
+    background-color: black;
+    width: 660px;
+    margin: 0 auto;
+}
+
+.flex{
+    display: flex;
+}
+
+.cinza{
+    background-color: grey;
+    padding: 80px;
+    margin: 10px;
+}
+.alongar{
+    padding-right: 283px;
+}
+
+.aumentar{
+    padding-bottom: 283px;
+}
+
+footer{
+    background-color: #571d94
+}
+a{
+    color: white;
+    font-size: 20px;
+    text-decoration: none;
+}
